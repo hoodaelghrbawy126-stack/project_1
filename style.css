@@ -1,0 +1,35 @@
+body{
+    padding:30px
+}
+button{
+    background-color: green;
+    color: white;
+    border-radius: 9px;
+    height: 30px;
+    font-size:18px;
+    border: none;
+}
+button:hover{
+    background-color: rgb(94, 172, 94);
+    transition: 0.2s;
+}
+button:focus{
+    background-color: rgb(31, 68, 31);
+}
+
+@media(max-width:1024px){
+    button{
+        padding:3px;
+        font-size:14px;
+        width:30%;
+    }
+}
+@media(max-width:768px){
+    button{
+        padding: 4px;
+        font-size:11px;
+        width:100%;
+        margin-top:6px;
+        
+    }
+}
